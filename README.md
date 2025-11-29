@@ -236,7 +236,7 @@ This project is created for educational purposes.
 
 ## 👤 Author
 
-MERN Stack Assignment - Full Stack Development
+MERN Stack Assignment - Full Stack Development (Som Kumar Pawar)
 
 ---
 
